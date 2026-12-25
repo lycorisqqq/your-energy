@@ -1,0 +1,54 @@
+<footer class="footer">
+  <div class="container footer-container">
+    <div class="footer-brand">
+      <a class="logo" href="./index.html" aria-label="Your Energy, home page">
+        <svg class="logo-icon" width="132" height="17" aria-hidden="true"><use href="./img/sprite.svg#logo"></use></svg>
+      </a>
+      <load src="/partials/socials.html" />
+    </div>
+
+    <p class="slogan">Transforming your <em>body</em> shape with us</p>
+
+    <form class="subscribe" novalidate data-subscribe>
+      <label class="subscribe-label" for="subscribe-email">Subscribe and learn about new exercises!</label>
+      <input class="field" id="subscribe-email" type="email" name="email" placeholder="Email" autocomplete="email" required />
+      <button class="button" type="submit">Send</button>
+    </form>
+
+    <p class="copyright">Your Energy. All rights reserved.</p>
+    <p class="legal"><span>Privacy Policy</span> / <span>Terms of Service</span></p>
+    <p class="year">©2023</p>
+  </div>
+</footer>
+
+<button class="to-top" type="button" aria-label="Back to top" data-to-top hidden>
+  <svg width="28" height="28" aria-hidden="true"><use href="./img/sprite.svg#up"></use></svg>
+</button>
+
+<dialog class="modal exercise-modal" aria-labelledby="exercise-modal-title" data-exercise-modal>
+  <div class="modal-content" data-dialog-content></div>
+</dialog>
+
+<dialog class="modal rating-modal" aria-label="Rate the exercise" data-rating-modal>
+  <div class="modal-content" data-dialog-content>
+    <button class="modal-close" type="button" aria-label="Close" data-close>
+      <svg width="28" height="28" aria-hidden="true"><use href="./img/sprite.svg#close"></use></svg>
+    </button>
+    <form class="rating-form" novalidate data-rating-form>
+      <fieldset class="rating-fieldset">
+        <legend class="rating-legend">Rating</legend>
+        <div class="rating-row">
+          <output class="rating-value" data-rating-value>0.0</output>
+          <div class="rating-stars" data-rating-stars></div>
+        </div>
+      </fieldset>
+      <label class="visually-hidden" for="rating-email">Email</label>
+      <input class="field" id="rating-email" type="email" name="email" placeholder="Email" autocomplete="email" required />
+      <label class="visually-hidden" for="rating-review">Your comment</label>
+      <textarea class="field field-area" id="rating-review" name="review" placeholder="Your comment"></textarea>
+      <button class="button" type="submit">Send</button>
+    </form>
+  </div>
+</dialog>
+
+<div class="toast" role="status" popover="manual" data-toast></div>

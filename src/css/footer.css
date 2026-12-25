@@ -1,0 +1,129 @@
+.footer {
+  padding: 40px 0 20px;
+  background-color: var(--dark);
+  color: var(--light);
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0 20px;
+}
+
+.footer-brand,
+.slogan,
+.subscribe,
+.copyright {
+  grid-column: 1 / -1;
+}
+
+.footer-brand .logo {
+  width: max-content;
+  margin-bottom: 12px;
+}
+
+.slogan {
+  margin-top: 40px;
+  font-size: 38px;
+  line-height: 1.16;
+  letter-spacing: -0.03em;
+}
+
+.subscribe {
+  margin-top: 20px;
+}
+
+.subscribe-label {
+  display: block;
+  font-size: 14px;
+}
+
+.subscribe .field {
+  margin: 20px 0;
+}
+
+.copyright,
+.legal,
+.year {
+  color: #d9d9d9;
+  font-size: 14px;
+  line-height: 1.3;
+}
+
+.copyright {
+  margin-top: 72px;
+}
+
+.legal,
+.year {
+  margin-top: 12px;
+}
+
+@media (min-width: 768px) {
+  .footer {
+    padding: 60px 0 16px;
+  }
+
+  .footer-container {
+    grid-template-columns: 238px 1fr auto;
+    gap: 0 32px;
+  }
+
+  .footer-brand {
+    grid-row: 1 / 3;
+    grid-column: 1;
+  }
+
+  .footer-brand .logo {
+    margin-bottom: 20px;
+  }
+
+  .slogan {
+    grid-column: 2 / -1;
+    margin-top: 0;
+    font-size: 60px;
+    line-height: 1;
+  }
+
+  .subscribe {
+    grid-column: 2 / -1;
+    max-width: 352px;
+    margin-top: 32px;
+  }
+
+  .subscribe-label {
+    font-size: 18px;
+    line-height: 1.33;
+  }
+
+  .copyright,
+  .legal,
+  .year {
+    grid-column: auto;
+    margin-top: 64px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .footer-container {
+    grid-template-columns: 283px 1fr 352px;
+  }
+
+  .slogan {
+    grid-column: 2;
+    max-width: 640px;
+  }
+
+  .subscribe {
+    grid-row: 1 / 3;
+    grid-column: 3;
+    margin-top: 0;
+  }
+
+  .copyright,
+  .legal,
+  .year {
+    grid-row: 3;
+    margin-top: 72px;
+  }
+}
