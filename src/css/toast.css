@@ -1,0 +1,28 @@
+.toast {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  bottom: auto;
+  left: auto;
+  z-index: 10;
+  display: none;
+  max-width: calc(100% - 40px);
+  width: 360px;
+  margin: 0;
+  padding: 16px 20px;
+  border: 1px solid #1c7c4a;
+  border-left-width: 6px;
+  border-radius: 12px;
+  background-color: var(--white);
+  color: var(--dark);
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.toast.is-visible {
+  display: block;
+}
+
+.toast.is-error {
+  border-color: #c0362c;
+}

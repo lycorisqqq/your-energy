@@ -1,0 +1,47 @@
+<section class="exercises" id="exercises" aria-labelledby="exercises-title">
+  <div class="container exercises-container">
+    <div class="exercises-head">
+      <h2 class="section-title" id="exercises-title">Exercises<span class="category-name" data-category-name></span></h2>
+
+      <form class="search" role="search" data-search hidden>
+        <label class="visually-hidden" for="search-input">Search exercises by name</label>
+        <input class="search-input" id="search-input" type="text" name="keyword" placeholder="Search" autocomplete="off" />
+        <button class="search-clear" type="button" aria-label="Clear search" data-search-clear hidden>
+          <svg width="16" height="16" aria-hidden="true"><use href="./img/sprite.svg#close"></use></svg>
+        </button>
+        <button class="search-submit" type="submit" aria-label="Search">
+          <svg width="20" height="20" aria-hidden="true"><use href="./img/sprite.svg#search"></use></svg>
+        </button>
+      </form>
+
+      <ul class="filters" data-filters>
+        <li><button class="filter is-active" type="button" aria-pressed="true" data-filter="Muscles">Muscles</button></li>
+        <li><button class="filter" type="button" aria-pressed="false" data-filter="Body parts">Body parts</button></li>
+        <li><button class="filter" type="button" aria-pressed="false" data-filter="Equipment">Equipment</button></li>
+      </ul>
+    </div>
+
+    <div class="exercises-main">
+      <div class="exercises-content" aria-live="polite" aria-busy="true" data-content></div>
+      <nav class="pagination" aria-label="Pages" data-pagination hidden></nav>
+    </div>
+
+    <div class="exercises-side">
+      <load src="/partials/quote.html" />
+      <picture class="side-picture">
+        <source type="image/webp" srcset="./img/friends-water.webp 1x, ./img/friends-water-2x.webp 2x" />
+        <img src="./img/friends-water.jpg" srcset="./img/friends-water.jpg 1x, ./img/friends-water-2x.jpg 2x" alt="Two friends drinking water after a workout" width="444" height="242" loading="lazy" />
+      </picture>
+      <article class="norm">
+        <span class="round-icon">
+          <svg width="20" height="16" aria-hidden="true"><use href="./img/sprite.svg#dumbbell"></use></svg>
+        </span>
+        <h3 class="norm-title">110 min</h3>
+        <p class="norm-subtitle">Daily norm of sports</p>
+        <p class="norm-text">
+          The World Health Organization recommends at least 150 minutes of moderate-intensity aerobic physical activity throughout the week for adults aged 18-64. However, what happens if we adjust that number to 110 minutes every day? While it might seem like a high number to hit, dedicating 110 minutes daily to sporting activities may offer unparalleled benefits to physical health, mental well-being, and overall quality of life.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>

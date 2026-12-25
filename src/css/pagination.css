@@ -1,0 +1,59 @@
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin-top: 32px;
+}
+
+.page,
+.page-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid transparent;
+  border-radius: 50%;
+}
+
+.page {
+  color: var(--muted);
+  font-size: 18px;
+  line-height: 1;
+}
+
+.page:hover {
+  color: var(--dark);
+}
+
+.page.is-active {
+  border-color: var(--dark);
+  color: var(--dark);
+}
+
+.page-dots {
+  color: var(--muted);
+}
+
+.page-arrow {
+  border-color: var(--dark);
+}
+
+.page-arrow:disabled {
+  opacity: 0.25;
+}
+
+.page-arrow.is-back svg {
+  transform: rotate(180deg);
+}
+
+@media (min-width: 768px) {
+  .pagination {
+    gap: 8px;
+  }
+
+  .page {
+    font-size: 22px;
+  }
+}

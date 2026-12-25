@@ -1,0 +1,12 @@
+@import 'modern-normalize/modern-normalize.css';
+@import './base.css';
+@import './header.css';
+@import './hero.css';
+@import './side.css';
+@import './exercises.css';
+@import './cards.css';
+@import './pagination.css';
+@import './favorites.css';
+@import './footer.css';
+@import './modal.css';
+@import './toast.css';

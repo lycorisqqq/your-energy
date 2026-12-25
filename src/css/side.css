@@ -1,0 +1,100 @@
+.quote {
+  display: grid;
+  grid-template-columns: 32px 1fr 24px;
+  gap: 0 20px;
+  align-items: center;
+  align-content: start;
+  padding: 20px;
+  border-radius: 20px;
+  background-color: var(--dark);
+  color: var(--light);
+}
+
+.quote-runner {
+  background-color: var(--dark-soft);
+}
+
+.quote-title {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.quote-text,
+.quote-author {
+  grid-column: 2 / -1;
+  overflow-wrap: anywhere;
+}
+
+.quote-text {
+  min-height: 72px;
+  color: var(--muted-on-dark);
+  font-size: 14px;
+  line-height: 1.29;
+}
+
+.quote-author {
+  min-height: 18px;
+  margin-top: 12px;
+  font-size: 14px;
+  line-height: 1.29;
+}
+
+.side-picture img {
+  width: 100%;
+  height: 240px;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.norm {
+  display: grid;
+  grid-template-columns: 32px 1fr;
+  gap: 0 20px;
+  align-items: center;
+  padding: 20px;
+  border-radius: 20px;
+  background-color: var(--white);
+}
+
+.norm-title {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.norm-subtitle {
+  grid-column: 2;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.29;
+}
+
+.norm-text {
+  display: -webkit-box;
+  grid-column: 2;
+  max-height: 90px;
+  overflow: hidden;
+  margin-top: 16px;
+  font-size: 14px;
+  line-height: 1.29;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 5;
+}
+
+@media (min-width: 768px) {
+  .quote,
+  .norm {
+    padding: 40px;
+  }
+
+  .quote-title,
+  .norm-title {
+    font-size: 24px;
+  }
+
+  .quote-author {
+    margin-top: 16px;
+    font-size: 16px;
+  }
+}

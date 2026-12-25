@@ -1,0 +1,98 @@
+.favorites {
+  padding: 56px 0 64px;
+}
+
+.favorites-container {
+  display: grid;
+  gap: 20px;
+}
+
+.favorites-side {
+  display: grid;
+  gap: 20px;
+}
+
+.favorites-main {
+  margin-top: 20px;
+}
+
+.norm-small {
+  padding: 20px;
+  border-radius: 20px;
+  background-color: var(--white);
+}
+
+.norm-small-icon {
+  margin-bottom: 16px;
+}
+
+.favorites-picture img {
+  width: 100%;
+  height: 120px;
+  border-radius: 20px;
+  object-fit: cover;
+  object-position: 50% 15%;
+}
+
+@media (min-width: 768px) {
+  .favorites {
+    padding: 72px 0 100px;
+  }
+
+  .favorites-container {
+    gap: 32px;
+  }
+
+  .favorites-side {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .favorites-side .quote {
+    grid-column: 1 / -1;
+  }
+
+  .norm-small {
+    padding: 24px;
+  }
+
+  .favorites-picture img {
+    height: 141px;
+  }
+
+  .favorites-main {
+    margin-top: 32px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .favorites {
+    padding: 64px 0;
+  }
+
+  .favorites-container {
+    grid-template-columns: 495px 1fr;
+    align-items: start;
+  }
+
+  .favorites-container .section-title {
+    grid-column: 1 / -1;
+  }
+
+  .favorites-main {
+    margin-top: 0;
+  }
+
+  .favorites-main .cards {
+    max-height: 487px;
+    padding-right: 16px;
+    overflow-y: auto;
+    scrollbar-color: var(--dark) var(--line-light);
+    scrollbar-width: thin;
+  }
+
+  .favorites-main .empty {
+    padding-top: 104px;
+    max-width: 610px;
+  }
+}
