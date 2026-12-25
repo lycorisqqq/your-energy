@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Your Energy</title>
+    <meta name="description" content="Your Energy helps you find exercises by muscle, body part or equipment, rate them and save your favorites." />
+    <link rel="icon" type="image/svg+xml" href="/your-energy/favicon.svg" />
+    <link rel="preload" href="/your-energy/assets/dm-sans-Xz1IZZA0.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preconnect" href="https://your-energy.b.goit.study" crossorigin />
+    <script type="module" crossorigin src="/your-energy/index.js"></script>
+    <link rel="modulepreload" crossorigin href="/your-energy/assets/layout-BQj3z2s7.js">
+    <link rel="stylesheet" crossorigin href="/your-energy/assets/layout-R98sOqqz.css">
+  </head>
+  <body>
+    <header class="header">
+  <div class="container header-container">
+    <a class="logo" href="./index.html" aria-label="Your Energy, home page">
+      <svg class="logo-icon" width="132" height="17" aria-hidden="true"><use href="/your-energy/assets/sprite-nilGFSfF.svg#logo"></use></svg>
+    </a>
+
+    <nav class="header-nav" aria-label="Main">
+      <ul class="nav-list">
+        <li><a class="nav-link" href="./index.html">Home</a></li>
+        <li><a class="nav-link" href="./favorites.html">Favorites</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-socials">
+      <ul class="socials">
+  <li>
+    <a class="social-link" href="https://www.facebook.com/goITclub/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+      <svg class="social-icon" width="22" height="22" aria-hidden="true"><use href="/your-energy/assets/sprite-nilGFSfF.svg#facebook"></use></svg>
+    </a>
+  </li>
+  <li>
+    <a class="social-link" href="https://www.instagram.com/goitclub/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+      <svg class="social-icon" width="22" height="22" aria-hidden="true"><use href="/your-energy/assets/sprite-nilGFSfF.svg#instagram"></use></svg>
+    </a>
+  </li>
+  <li>
+    <a class="social-link" href="https://www.youtube.com/c/GoIT" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+      <svg class="social-icon" width="22" height="22" aria-hidden="true"><use href="/your-energy/assets/sprite-nilGFSfF.svg#youtube"></use></svg>
+    </a>
+  </li>
+</ul>
+
+    </div>
+
+    <button class="menu-open" type="button" aria-label="Open menu" aria-haspopup="dialog" data-menu-open>
+      <svg width="28" height="20" aria-hidden="true"><use href="/your-energy/assets/sprite-nilGFSfF.svg#menu"></use></svg>
+    </button>
+  </div>
+</header>
+
+<dialog class="menu" aria-label="Menu" data-menu>
+  <div class="menu-content" data-dialog-content>
+    <button class="menu-close" type="button" aria-label="Close menu" data-close>
+      <svg width="28" height="28" aria-hidden="true"><use href="/your-energy/assets/sprite-nilGFSfF.svg#close"></use></svg>
+    </button>
+    <nav aria-label="Mobile">
+      <ul class="menu-list">
+        <li><a class="menu-link" href="./index.html">Home</a></li>
+        <li><a class="menu-link" href="./favorites.html">Favorites</a></li>
+      </ul>
+    </nav>
+    <ul class="socials">
+  <li>
+    <a class="social-link" href="https://www.facebook.com/goITclub/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+      <svg class="social-icon" width="22" height="22" aria-hidden="true"><use href="/your-energy/assets/sprite-nilGFSfF.svg#facebook"></use></svg>
+    </a>
+  </li>
+  <li>
+    <a class="social-link" href="https://www.instagram.com/goitclub/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+      <svg class="social-icon" width="22" height="22" aria-hidden="true"><use href="/your-energy/assets/sprite-nilGFSfF.svg#instagram"></use></svg>
+    </a>
+  </li>
+  <li>
+    <a class="social-link" href="https://www.youtube.com/c/GoIT" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+      <svg class="social-icon" width="22" height="22" aria-hidden="true"><use href="/your-energy/assets/sprite-nilGFSfF.svg#youtube"></use></svg>
+    </a>
+  </li>
+</ul>
+
+  </div>
+</dialog>
+
+
+    <main>
+      <section class="hero">
+  <div class="container hero-container">
+    <div class="hero-text">
+      <h1 class="hero-title">
+        <svg class="hero-sun" width="60" height="60" aria-hidden="true"><use href="/your-energy/assets/sprite-nilGFSfF.svg#sun"></use></svg>
+        Get <em>Body</em> in shape, Stay healthy
+      </h1>
+      <p class="hero-description">
+        Transform your physique and embrace a healthier lifestyle with our comprehensive fitness and nutrition support.
+      </p>
+    </div>
+
+    <div class="hero-side">
+      <picture class="hero-thumb">
+        <source type="image/webp" srcset="data:image/webp;base64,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 1x, /your-energy/assets/balance-2x-BUeVeVhj.webp 2x" />
+        <img src="data:image/jpeg;base64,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" srcset="data:image/jpeg;base64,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 1x, /your-energy/assets/balance-2x-DNJR0fSI.jpg 2x" alt="Two women balancing on one leg on the grass" width="168" height="100" loading="lazy" />
+      </picture>
+      <ul class="tags">
+        <li><a class="tag" href="#exercises">#Sport</a></li>
+        <li><a class="tag" href="#exercises">#Healthy</a></li>
+        <li><a class="tag" href="#exercises">#Workout</a></li>
+        <li><a class="tag" href="#exercises">#Diet</a></li>
+      </ul>
+    </div>
+
+    <picture class="hero-picture">
+      <source media="(min-width: 1440px)" type="image/webp" srcset="/your-energy/assets/hero-desktop-DBRiVyre.webp 1x, /your-energy/assets/hero-desktop-2x-C5MdMWYa.webp 2x" />
+      <source media="(min-width: 1440px)" srcset="/your-energy/assets/hero-desktop-w1YcWZv7.jpg 1x, /your-energy/assets/hero-desktop-2x-DB0j13s5.jpg 2x" />
+      <source media="(min-width: 768px)" type="image/webp" srcset="/your-energy/assets/hero-tablet-3hxSWNyf.webp 1x, /your-energy/assets/hero-tablet-2x-004luE6P.webp 2x" />
+      <source media="(min-width: 768px)" srcset="/your-energy/assets/hero-tablet-9wInHC4j.jpg 1x, /your-energy/assets/hero-tablet-2x-DKGcuR80.jpg 2x" />
+      <source type="image/webp" srcset="/your-energy/assets/hero-mobile-TF4h0aal.webp 1x, /your-energy/assets/hero-mobile-2x-CnelxRZp.webp 2x" />
+      <img src="/your-energy/assets/hero-mobile-C0oRtLns.jpg" srcset="/your-energy/assets/hero-mobile-C0oRtLns.jpg 1x, /your-energy/assets/hero-mobile-2x-0NGdo2Xc.jpg 2x" alt="Two women in a plank giving each other a high five by the lake" width="335" height="458" fetchpriority="high" />
+    </picture>
+  </div>
+</section>
+
+      <section class="exercises" id="exercises" aria-labelledby="exercises-title">
+  <div class="container exercises-container">
+    <div class="exercises-head">
+      <h2 class="section-title" id="exercises-title">Exercises<span class="category-name" data-category-name></span></h2>
+
+      <form class="search" role="search" data-search hidden>
+        <label class="visually-hidden" for="search-input">Search exercises by name</label>
+        <input class="search-input" id="search-input" type="text" name="keyword" placeholder="Search" autocomplete="off" />
+        <button class="search-clear" type="button" aria-label="Clear search" data-search-clear hidden>
+          <svg width="16" height="16" aria-hidden="true"><use href="/your-energy/assets/sprite-nilGFSfF.svg#close"></use></svg>
+        </button>
+        <button class="search-submit" type="submit" aria-label="Search">
+          <svg width="20" height="20" aria-hidden="true"><use href="/your-energy/assets/sprite-nilGFSfF.svg#search"></use></svg>
+        </button>
+      </form>
+
+      <ul class="filters" data-filters>
+        <li><button class="filter is-active" type="button" aria-pressed="true" data-filter="Muscles">Muscles</button></li>
+        <li><button class="filter" type="button" aria-pressed="false" data-filter="Body parts">Body parts</button></li>
+        <li><button class="filter" type="button" aria-pressed="false" data-filter="Equipment">Equipment</button></li>
+      </ul>
+    </div>
+
+    <div class="exercises-main">
+      <div class="exercises-content" aria-live="polite" aria-busy="true" data-content></div>
+      <nav class="pagination" aria-label="Pages" data-pagination hidden></nav>
+    </div>
+
+    <div class="exercises-side">
+      <article class="quote" data-quote>
+  <span class="round-icon quote-runner">
+    <svg width="18" height="20" aria-hidden="true"><use href="/your-energy/assets/sprite-nilGFSfF.svg#runner"></use></svg>
+  </span>
+  <h2 class="quote-title">Quote of the day</h2>
+  <svg class="quote-mark" width="24" height="18" aria-hidden="true"><use href="/your-energy/assets/sprite-nilGFSfF.svg#quote"></use></svg>
+  <blockquote class="quote-text" data-quote-text>Loading the quote...</blockquote>
+  <p class="quote-author" data-quote-author></p>
+</article>
+
+      <picture class="side-picture">
+        <source type="image/webp" srcset="/your-energy/assets/friends-water-By99m0Y_.webp 1x, /your-energy/assets/friends-water-2x-DBnJTTbM.webp 2x" />
+        <img src="/your-energy/assets/friends-water-BfNJRO8G.jpg" srcset="/your-energy/assets/friends-water-BfNJRO8G.jpg 1x, /your-energy/assets/friends-water-2x-C42P0457.jpg 2x" alt="Two friends drinking water after a workout" width="444" height="242" loading="lazy" />
+      </picture>
+      <article class="norm">
+        <span class="round-icon">
+          <svg width="20" height="16" aria-hidden="true"><use href="/your-energy/assets/sprite-nilGFSfF.svg#dumbbell"></use></svg>
+        </span>
+        <h3 class="norm-title">110 min</h3>
+        <p class="norm-subtitle">Daily norm of sports</p>
+        <p class="norm-text">
+          The World Health Organization recommends at least 150 minutes of moderate-intensity aerobic physical activity throughout the week for adults aged 18-64. However, what happens if we adjust that number to 110 minutes every day? While it might seem like a high number to hit, dedicating 110 minutes daily to sporting activities may offer unparalleled benefits to physical health, mental well-being, and overall quality of life.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+    </main>
+
+    <footer class="footer">
+  <div class="container footer-container">
+    <div class="footer-brand">
+      <a class="logo" href="./index.html" aria-label="Your Energy, home page">
+        <svg class="logo-icon" width="132" height="17" aria-hidden="true"><use href="/your-energy/assets/sprite-nilGFSfF.svg#logo"></use></svg>
+      </a>
+      <ul class="socials">
+  <li>
+    <a class="social-link" href="https://www.facebook.com/goITclub/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+      <svg class="social-icon" width="22" height="22" aria-hidden="true"><use href="/your-energy/assets/sprite-nilGFSfF.svg#facebook"></use></svg>
+    </a>
+  </li>
+  <li>
+    <a class="social-link" href="https://www.instagram.com/goitclub/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+      <svg class="social-icon" width="22" height="22" aria-hidden="true"><use href="/your-energy/assets/sprite-nilGFSfF.svg#instagram"></use></svg>
+    </a>
+  </li>
+  <li>
+    <a class="social-link" href="https://www.youtube.com/c/GoIT" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+      <svg class="social-icon" width="22" height="22" aria-hidden="true"><use href="/your-energy/assets/sprite-nilGFSfF.svg#youtube"></use></svg>
+    </a>
+  </li>
+</ul>
+
+    </div>
+
+    <p class="slogan">Transforming your <em>body</em> shape with us</p>
+
+    <form class="subscribe" novalidate data-subscribe>
+      <label class="subscribe-label" for="subscribe-email">Subscribe and learn about new exercises!</label>
+      <input class="field" id="subscribe-email" type="email" name="email" placeholder="Email" autocomplete="email" required />
+      <button class="button" type="submit">Send</button>
+    </form>
+
+    <p class="copyright">Your Energy. All rights reserved.</p>
+    <p class="legal"><span>Privacy Policy</span> / <span>Terms of Service</span></p>
+    <p class="year">©2023</p>
+  </div>
+</footer>
+
+<button class="to-top" type="button" aria-label="Back to top" data-to-top hidden>
+  <svg width="28" height="28" aria-hidden="true"><use href="/your-energy/assets/sprite-nilGFSfF.svg#up"></use></svg>
+</button>
+
+<dialog class="modal exercise-modal" aria-labelledby="exercise-modal-title" data-exercise-modal>
+  <div class="modal-content" data-dialog-content></div>
+</dialog>
+
+<dialog class="modal rating-modal" aria-label="Rate the exercise" data-rating-modal>
+  <div class="modal-content" data-dialog-content>
+    <button class="modal-close" type="button" aria-label="Close" data-close>
+      <svg width="28" height="28" aria-hidden="true"><use href="/your-energy/assets/sprite-nilGFSfF.svg#close"></use></svg>
+    </button>
+    <form class="rating-form" novalidate data-rating-form>
+      <fieldset class="rating-fieldset">
+        <legend class="rating-legend">Rating</legend>
+        <div class="rating-row">
+          <output class="rating-value" data-rating-value>0.0</output>
+          <div class="rating-stars" data-rating-stars></div>
+        </div>
+      </fieldset>
+      <label class="visually-hidden" for="rating-email">Email</label>
+      <input class="field" id="rating-email" type="email" name="email" placeholder="Email" autocomplete="email" required />
+      <label class="visually-hidden" for="rating-review">Your comment</label>
+      <textarea class="field field-area" id="rating-review" name="review" placeholder="Your comment"></textarea>
+      <button class="button" type="submit">Send</button>
+    </form>
+  </div>
+</dialog>
+
+<div class="toast" role="status" popover="manual" data-toast></div>
+
+
+  </body>
+</html>
