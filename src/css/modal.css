@@ -8,6 +8,8 @@
   border-radius: 15px;
   background-color: var(--dark);
   color: var(--light);
+  scrollbar-color: var(--dark-soft) var(--dark);
+  scrollbar-width: thin;
 }
 
 .modal::backdrop {
